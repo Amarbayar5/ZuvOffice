@@ -1,0 +1,224 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Onest Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Manrope Variable", "Onest Variable", ui-sans-serif, system-ui, sans-serif;
+  --brand: #0b5a45;
+  --brand-dark: #063e30;
+  --brand-deeper: #04281f;
+}
+
+@layer base {
+  * {
+    @apply border-emerald-900/10;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-brand-cream font-sans text-brand-ink antialiased;
+    font-feature-settings: "ss01" on, "cv11" on;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    @apply bg-brand-lime/60 text-brand-deeper;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-emerald-600 ring-offset-2 ring-offset-white;
+  }
+
+  h1, h2, h3, h4, h5 {
+    @apply font-display tracking-tight text-brand-deeper;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  /* Custom scrollbars */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(6, 78, 59, 0.18);
+    border-radius: 999px;
+    border: 3px solid transparent;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(6, 78, 59, 0.35);
+    border: 3px solid transparent;
+    background-clip: content-box;
+  }
+}
+
+@layer components {
+  .container-wide {
+    @apply mx-auto w-full max-w-[1320px] px-5 md:px-8 xl:px-10;
+  }
+
+  .section {
+    @apply py-16 md:py-24;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.2em] text-emerald-700;
+  }
+
+  .eyebrow::before {
+    content: "";
+    @apply inline-block h-1.5 w-1.5 rounded-full bg-brand-lime;
+    box-shadow: 0 0 0 3px rgba(215, 241, 113, 0.3);
+  }
+
+  .eyebrow-light {
+    @apply inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.2em] text-brand-lime;
+  }
+
+  .eyebrow-light::before {
+    content: "";
+    @apply inline-block h-1.5 w-1.5 rounded-full bg-brand-lime;
+  }
+
+  .card-surface {
+    @apply rounded-3xl border border-emerald-950/[0.07] bg-white shadow-soft;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-card;
+  }
+
+  .pattern-dots {
+    background-image: radial-gradient(rgba(11, 90, 69, 0.16) 1px, transparent 1px);
+    background-size: 16px 16px;
+  }
+
+  .pattern-dots-light {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px);
+    background-size: 16px 16px;
+  }
+
+  .pattern-grid {
+    background-image:
+      linear-gradient(rgba(11, 90, 69, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(11, 90, 69, 0.045) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-emerald-800 via-emerald-600 to-teal-500 bg-clip-text text-transparent;
+  }
+
+  .rich-content p {
+    @apply mb-4 leading-[1.85] text-slate-700 last:mb-0;
+  }
+
+  .rich-content h3 {
+    @apply mb-3 mt-8 text-xl font-bold;
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-[13px] font-semibold text-slate-700;
+  }
+
+  .input-base {
+    @apply flex h-11 w-full rounded-xl border border-slate-200 bg-white px-3.5 text-sm text-slate-900 shadow-[0_1px_2px_rgba(15,23,42,0.03)] outline-none transition placeholder:text-slate-400 focus:border-emerald-500 focus:ring-4 focus:ring-emerald-500/10 disabled:cursor-not-allowed disabled:bg-slate-50 disabled:opacity-70;
+  }
+
+  .table-shell {
+    @apply overflow-hidden rounded-2xl border border-slate-200/80 bg-white;
+  }
+
+  .data-table {
+    @apply w-full border-collapse text-left text-sm;
+  }
+
+  .data-table thead {
+    @apply bg-slate-50/80 text-[11px] font-semibold uppercase tracking-wider text-slate-500;
+  }
+
+  .data-table th {
+    @apply whitespace-nowrap px-4 py-3 font-semibold;
+  }
+
+  .data-table td {
+    @apply border-t border-slate-100 px-4 py-3.5 align-middle text-slate-700;
+  }
+
+  .data-table tbody tr {
+    @apply transition-colors hover:bg-emerald-50/30;
+  }
+
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer utilities {
+  .animation-delay-100 { animation-delay: 100ms; }
+  .animation-delay-200 { animation-delay: 200ms; }
+  .animation-delay-300 { animation-delay: 300ms; }
+  .animation-delay-400 { animation-delay: 400ms; }
+  .animation-delay-500 { animation-delay: 500ms; }
+  .text-shadow-hero { text-shadow: 0 2px 24px rgba(4, 40, 31, 0.25); }
+}
+
+/* Radix dialog animation. Keep the -50%/-50% centering inside the keyframes:
+   a transform-only animation would otherwise override the utility classes. */
+[data-state="open"].dialog-overlay {
+  animation: dialog-overlay-in 0.18s ease both;
+}
+[data-state="open"].dialog-content {
+  animation: dialog-content-in 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes dialog-overlay-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes dialog-content-in {
+  from { opacity: 0; transform: translate(-50%, calc(-50% + 12px)) scale(0.98); }
+  to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
