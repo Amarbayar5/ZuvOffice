@@ -1,4 +1,4 @@
-﻿import { desc, eq, inArray, sql } from "drizzle-orm";
+﻿import { desc, eq, sql } from "drizzle-orm";
 import { CheckCircle2, ClipboardList, FileText, Paperclip, Pencil, Plus, Trash2 } from "lucide-react";
 import { getDb } from "@/lib/db";
 import * as s from "@/lib/db/schema";
@@ -14,7 +14,7 @@ import {
   saveAssignmentAction,
 } from "@/app/actions/admin-academics";
 import { SUBMISSION_STATUS_LABELS } from "@/lib/constants";
-import { addDaysISO, formatDate, formatDateTime, formatTime, todayISO } from "@/lib/format";
+import { addDaysISO, formatDateTime, formatTime, todayISO } from "@/lib/format";
 import { fullName, shortName } from "@/lib/utils";
 
 export const metadata = { title: "Даалгавар" };
@@ -244,7 +244,7 @@ export default async function AdminHomeworkPage() {
                               <input type="hidden" name="id" value={a.id} />
                               {fields(a)}
                             </ModalForm>
-                            <InlineAction action={archiveAssignmentAction} fields={{ id: a.id }} variant="ghost" size="xs" className="text-rose-600 hover:bg-rose-50" confirm={`«${a.title}»-г архивлах уу?`}>
+                            <InlineAction action={archiveAssignmentAction} fields={{ id: a.id }} variant="ghost" size="xs" className="text-rose-600 hover:bg-rose-50" confirm={`«${a.title}»-г архивлах уу?`} label="Даалгавар архивлах">
                               <Trash2 className="h-3.5 w-3.5" />
                             </InlineAction>
                           </div>

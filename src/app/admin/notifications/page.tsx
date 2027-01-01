@@ -1,5 +1,5 @@
 ﻿import Link from "next/link";
-import { and, desc, eq } from "drizzle-orm";
+import { desc, eq } from "drizzle-orm";
 import { Bell, BellRing, CheckCheck, ExternalLink, Trash2 } from "lucide-react";
 import { getDb } from "@/lib/db";
 import * as s from "@/lib/db/schema";

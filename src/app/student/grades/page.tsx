@@ -1,5 +1,5 @@
 ﻿import Link from "next/link";
-import { and, desc, eq, inArray } from "drizzle-orm";
+import { and, desc, eq } from "drizzle-orm";
 import { Award, Filter, MessageSquare, Star, TrendingUp } from "lucide-react";
 import { getDb } from "@/lib/db";
 import * as s from "@/lib/db/schema";

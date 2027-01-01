@@ -2,7 +2,7 @@
 
 **ZUV OFFICE EDUCATION CENTER**-ийн албан ёсны вэбсайт болон сургалтын удирдлагын систем (Admin / Багш / Сурагч портал) нэг Next.js аппликейшн, нэг PostgreSQL өгөгдлийн сан дээр.
 
-> Байгууллага: ЗӨВ ОФФИС / ZUV OFFICE EDUCATION CENTER · 2023 оноос · Цэцэрлэг, Архангай
+> Байгууллага: ЗӨВ ОФФИС / ZUV OFFICE EDUCATION CENTER · 2023 оноос · Цэцэрлэг сум, Архангай
 > Утас: 8806 2134 · Имэйл: zuvoffice@gmail.com · Facebook: https://www.facebook.com/ZUVOffice
 > Уриа: «Хүүхэд, залуусын ирээдүйн төлөө хамтдаа хичээцгээе.»
 

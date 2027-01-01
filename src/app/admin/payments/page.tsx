@@ -261,7 +261,7 @@ export default async function AdminPaymentsPage({ searchParams }: { searchParams
                                 </ModalForm>
                               )}
                               {inv.status !== "VOID" && (
-                                <InlineAction action={voidInvoiceAction} fields={{ id: inv.id }} variant="ghost" size="xs" className="text-rose-600 hover:bg-rose-50" confirm={`«${inv.title}» нэхэмжлэлийг хүчингүй болгох уу?${paid > 0 ? " Бүртгэгдсэн төлбөр хэвээр үлдэнэ." : ""}`}>
+                                <InlineAction action={voidInvoiceAction} fields={{ id: inv.id }} variant="ghost" size="xs" className="text-rose-600 hover:bg-rose-50" confirm={`«${inv.title}» нэхэмжлэлийг хүчингүй болгох уу?${paid > 0 ? " Бүртгэгдсэн төлбөр хэвээр үлдэнэ." : ""}`} label="Нэхэмжлэл хүчингүй болгох">
                                   <Ban className="h-3.5 w-3.5" />
                                 </InlineAction>
                               )}

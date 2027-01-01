@@ -238,6 +238,7 @@ export function InlineAction({
   size = "sm",
   className,
   title,
+  label,
   hidden = true,
   successRedirect,
   onSuccess,
@@ -248,6 +249,8 @@ export function InlineAction({
   confirm?: string;
   variant?: ButtonProps["variant"];
   size?: ButtonProps["size"];
+  /** Accessible name for icon-only buttons. Falls back to title. */
+  label?: string;
   className?: string;
   title?: string;
   hidden?: boolean;
@@ -279,7 +282,7 @@ export function InlineAction({
       {Object.entries(fields).map(([k, v]) =>
         v === undefined ? null : <input key={k} type="hidden" name={k} value={String(v)} />,
       )}
-      <button type="submit" title={title} className={cn(buttonVariants({ variant, size }), className)}>
+      <button type="submit" title={title ?? label} aria-label={label ?? title} className={cn(buttonVariants({ variant, size }), className)}>
         {children}
       </button>
     </form>

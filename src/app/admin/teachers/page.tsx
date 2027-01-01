@@ -7,7 +7,7 @@ import { requireRolePage } from "@/lib/auth/session";
 import { PageHeading } from "@/components/portal/page-heading";
 import { SectionCard, StatCard } from "@/components/portal/ui";
 import { ModalForm, InlineAction } from "@/components/portal/action-form";
-import { Field, Input, Select, Textarea, Checkbox } from "@/components/ui/form";
+import { Field, Input, Textarea, Checkbox } from "@/components/ui/form";
 import { Badge } from "@/components/ui/badge";
 import {
   adminResetPasswordAction,

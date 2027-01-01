@@ -79,9 +79,9 @@ export function SectionCard({
   bodyClassName?: string;
 }) {
   return (
-    <section className={cn("rounded-2xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.03)]", className)}>
+    <section className={cn("min-w-0 rounded-2xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.03)]", className)}>
       <div className="flex flex-wrap items-start justify-between gap-3 px-5 pb-0 pt-5 sm:px-6 sm:pt-5">
-        <div>
+        <div className="min-w-0">
           <h2 className="font-display text-[16px] font-bold text-brand-deeper">{title}</h2>
           {description && <p className="mt-0.5 text-[12.5px] text-slate-500">{description}</p>}
         </div>

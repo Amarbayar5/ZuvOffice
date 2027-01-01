@@ -18,7 +18,7 @@ import * as s from "@/lib/db/schema";
 import { requireStudentPage } from "@/lib/auth/session";
 import { getStudentClassIds, getStudentClasses } from "@/lib/student-scope";
 import { PageHeading } from "@/components/portal/page-heading";
-import { StatCard, SectionCard, MiniBar } from "@/components/portal/ui";
+import { StatCard, SectionCard } from "@/components/portal/ui";
 import { DonutChart, TrendAreaChart } from "@/components/portal/charts";
 import { Badge } from "@/components/ui/badge";
 import { ASSESSMENT_TYPE_LABELS, ATTENDANCE_LABELS, SUBMISSION_STATUS_LABELS, WEEKDAYS } from "@/lib/constants";

@@ -42,7 +42,6 @@ export function SetupTwoFactorForm({
 
       <div className="mt-7 grid gap-5 rounded-2xl border border-slate-200 bg-slate-50/60 p-5 sm:grid-cols-[168px_1fr] sm:items-center">
         <div className="mx-auto rounded-2xl border border-slate-200 bg-white p-2.5 shadow-sm">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={qrDataUrl} alt="2FA QR код" width={148} height={148} className="h-[148px] w-[148px]" />
         </div>
         <div className="text-[13px] leading-relaxed text-slate-600">

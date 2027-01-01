@@ -1,4 +1,4 @@
-﻿import { and, desc, eq, inArray, sql } from "drizzle-orm";
+﻿import { desc, eq, inArray } from "drizzle-orm";
 import { Archive, CheckCircle2, ClipboardList, FileText, Paperclip, Pencil, Plus } from "lucide-react";
 import { getDb } from "@/lib/db";
 import * as s from "@/lib/db/schema";
@@ -272,7 +272,7 @@ export default async function TeacherHomeworkPage() {
                                   {fields(a)}
                                 </ModalForm>
                                 {a.status !== "ARCHIVED" && (
-                                  <InlineAction action={archiveTeacherAssignmentAction} fields={{ id: a.id }} variant="ghost" size="xs" className="text-rose-600 hover:bg-rose-50" confirm={`«${a.title}»-г архивлах уу? Сурагчдад харагдахаа болино.`}>
+                                  <InlineAction action={archiveTeacherAssignmentAction} fields={{ id: a.id }} variant="ghost" size="xs" className="text-rose-600 hover:bg-rose-50" confirm={`«${a.title}»-г архивлах уу? Сурагчдад харагдахаа болино.`} label="Даалгавар архивлах">
                                     <Archive className="h-3.5 w-3.5" />
                                   </InlineAction>
                                 )}

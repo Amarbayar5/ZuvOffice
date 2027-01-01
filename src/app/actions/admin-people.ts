@@ -39,10 +39,6 @@ async function roleId(code: "STUDENT" | "TEACHER" | "ADMIN"): Promise<string> {
   return r.id;
 }
 
-function dob(v: string): Date {
-  return new Date(`${v}T00:00:00Z`);
-}
-
 export async function createStudentAction(_prev: ActionState, formData: FormData): Promise<ActionState> {
   const actor = await requireActionUser(["ADMIN"]);
   if (!actor) return DENIED;

@@ -1,5 +1,5 @@
 ﻿import Link from "next/link";
-import { and, count, desc, eq, ilike, sql, type SQL } from "drizzle-orm";
+import { and, count, desc, eq, ilike, type SQL } from "drizzle-orm";
 import { Activity, Filter, Search, ShieldCheck } from "lucide-react";
 import { getDb } from "@/lib/db";
 import * as s from "@/lib/db/schema";

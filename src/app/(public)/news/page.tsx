@@ -84,7 +84,6 @@ export default async function NewsPage({
                 <article key={n.id} className="group flex flex-col overflow-hidden rounded-[28px] border border-emerald-950/[0.07] bg-brand-cream/50 transition duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-card">
                   <Link href={`/news/${n.slug}`} className="relative block h-52 overflow-hidden bg-emerald-950">
                     {n.imageUrl ? (
-                      // eslint-disable-next-line @next/next/no-img-element
                       <img src={n.imageUrl} alt={n.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
                     ) : (
                       <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-brand-dark via-emerald-700 to-teal-600">

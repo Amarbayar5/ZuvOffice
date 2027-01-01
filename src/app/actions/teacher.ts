@@ -13,7 +13,6 @@ import {
   fieldErrors,
   gradeCreateSchema,
   gradeUpdateSchema,
-  studentSubmissionSchema,
   submissionReviewSchema,
   teacherNoteSchema,
   zUuid,

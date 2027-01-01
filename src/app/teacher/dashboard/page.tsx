@@ -1,5 +1,5 @@
 ﻿import Link from "next/link";
-import { and, count, desc, eq, gte, inArray, sql } from "drizzle-orm";
+import { and, count, desc, eq, gte, inArray } from "drizzle-orm";
 import {
   ArrowRight,
   Award,

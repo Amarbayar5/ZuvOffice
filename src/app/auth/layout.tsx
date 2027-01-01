@@ -58,7 +58,6 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
 
         <div className="relative mt-10 flex-1">
           <div className="overflow-hidden rounded-[26px] border border-white/10 bg-white/[0.04] p-2 shadow-float backdrop-blur">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/brand/cover.jpg" alt="ЗӨВ ОФФИС боловсролын төв" className="h-auto w-full rounded-[20px] object-cover" />
           </div>
           <div className="relative z-10 mx-auto -mt-7 w-[88%] rounded-2xl border border-white/10 bg-[#072f26]/95 p-4 shadow-float backdrop-blur">

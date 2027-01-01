@@ -7,7 +7,7 @@ import { requireRolePage } from "@/lib/auth/session";
 import { PageHeading } from "@/components/portal/page-heading";
 import { SectionCard, StatCard, Pagination } from "@/components/portal/ui";
 import { ModalForm, InlineAction } from "@/components/portal/action-form";
-import { Field, Input, Select, Textarea } from "@/components/ui/form";
+import { Field, Input, Select } from "@/components/ui/form";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -19,7 +19,7 @@ import {
   updateStudentAction,
 } from "@/app/actions/admin-people";
 import { ENROLLMENT_LABELS } from "@/lib/constants";
-import { formatDateShort, formatDate } from "@/lib/format";
+import { formatDateShort } from "@/lib/format";
 import { fullName, initials } from "@/lib/utils";
 
 export const metadata = { title: "Сурагчид" };

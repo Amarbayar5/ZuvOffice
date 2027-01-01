@@ -71,7 +71,6 @@ export default async function AboutPage() {
           <div className="relative">
             <div className="absolute -inset-5 rounded-[42px] bg-gradient-to-br from-brand-mint/70 to-brand-lime/30 blur-2xl" />
             <div className="relative overflow-hidden rounded-[30px] border border-emerald-950/[0.06] bg-brand-deeper p-2 shadow-float">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/brand/cover.jpg" alt="ЗӨВ ОФФИС-ийн хичээлийн орчин" className="aspect-[4/3] w-full rounded-[24px] object-cover" />
             </div>
             <div className="absolute -bottom-6 right-6 hidden rounded-2xl border border-emerald-950/[0.06] bg-white px-5 py-4 shadow-float sm:block">

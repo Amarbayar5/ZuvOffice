@@ -28,7 +28,6 @@ export function GalleryGrid({ items }: { items: GalleryEntry[] }) {
               )}
               aria-label={`${item.title} — томруулж харах`}
             >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={item.imageUrl}
                 alt={item.title}
@@ -56,7 +55,6 @@ export function GalleryGrid({ items }: { items: GalleryEntry[] }) {
         {active && (
           <DialogContent title={active.title} description={active.description ?? undefined} size="xl" className="bg-brand-deeper p-3 text-white sm:p-4">
             <div className="relative mt-1 overflow-hidden rounded-2xl bg-black/20">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={active.imageUrl} alt={active.title} className="max-h-[70vh] w-full object-contain" />
               {items.length > 1 && (
                 <>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { and, asc, desc, eq, isNull } from "drizzle-orm";
-import { ArrowUpRight, Clock, Search, Users } from "lucide-react";
+import { ArrowUpRight, Clock, Search } from "lucide-react";
 import { getDb } from "@/lib/db";
 import * as s from "@/lib/db/schema";
 import { formatMnt } from "@/lib/format";

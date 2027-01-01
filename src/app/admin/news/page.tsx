@@ -1,5 +1,5 @@
 ﻿import Link from "next/link";
-import { desc, eq, sql } from "drizzle-orm";
+import { desc, eq } from "drizzle-orm";
 import { ExternalLink, Eye, Image as ImageIcon, Newspaper, Pencil, Plus, Star, Tag, Trash2 } from "lucide-react";
 import { getDb } from "@/lib/db";
 import * as s from "@/lib/db/schema";
@@ -127,7 +127,6 @@ export default async function AdminNewsPage() {
                   <article key={n.id} className="flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:px-6">
                     <div className="h-20 w-full shrink-0 overflow-hidden rounded-xl bg-slate-100 sm:w-28">
                       {n.imageUrl ? (
-                        // eslint-disable-next-line @next/next/no-img-element
                         <img src={n.imageUrl} alt="" className="h-full w-full object-cover" />
                       ) : (
                         <span className="flex h-full w-full items-center justify-center text-slate-300"><ImageIcon className="h-6 w-6" /></span>
@@ -156,7 +155,7 @@ export default async function AdminNewsPage() {
                         <input type="hidden" name="id" value={n.id} />
                         {fields(n)}
                       </ModalForm>
-                      <InlineAction action={deleteNewsAction} fields={{ id: n.id }} variant="ghost" size="xs" className="text-rose-600 hover:bg-rose-50" confirm={`«${n.title}» мэдээг бүрмөсөн устгах уу?`}>
+                      <InlineAction action={deleteNewsAction} fields={{ id: n.id }} variant="ghost" size="xs" className="text-rose-600 hover:bg-rose-50" confirm={`«${n.title}» мэдээг бүрмөсөн устгах уу?`} label="Мэдээ устгах">
                         <Trash2 className="h-3.5 w-3.5" />
                       </InlineAction>
                     </div>

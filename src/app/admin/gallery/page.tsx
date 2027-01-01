@@ -77,7 +77,6 @@ export default async function AdminGalleryPage() {
               {items.map((item) => (
                 <article key={item.id} className="group overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.03)]">
                   <div className="relative aspect-[4/3] bg-slate-100">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={item.imageUrl} alt={item.title} className="h-full w-full object-cover" />
                     <div className="absolute left-2 top-2 flex gap-1">
                       <Badge variant={item.isPublished ? "success" : "warning"}>{item.isPublished ? "Нийтлэгдсэн" : "Нуугдсан"}</Badge>
@@ -93,7 +92,7 @@ export default async function AdminGalleryPage() {
                         <input type="hidden" name="id" value={item.id} />
                         {fields(item)}
                       </ModalForm>
-                      <InlineAction action={deleteGalleryAction} fields={{ id: item.id }} variant="ghost" size="xs" className="text-rose-600 hover:bg-rose-50" confirm={`«${item.title}» зургийг цомгоос устгах уу?`}>
+                      <InlineAction action={deleteGalleryAction} fields={{ id: item.id }} variant="ghost" size="xs" className="text-rose-600 hover:bg-rose-50" confirm={`«${item.title}» зургийг цомгоос устгах уу?`} label="Зураг устгах">
                         <Trash2 className="h-3.5 w-3.5" />
                       </InlineAction>
                     </div>

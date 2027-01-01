@@ -159,6 +159,13 @@
     @apply whitespace-nowrap px-4 py-3 font-semibold;
   }
 
+  /* Grid items default to min-width:auto, which lets wide tables and long
+     unbroken strings push columns past the viewport on mobile. Allow them to
+     shrink so inner overflow-x-auto wrappers handle the scrolling instead. */
+  .grid > * {
+    min-width: 0;
+  }
+
   .data-table td {
     @apply border-t border-slate-100 px-4 py-3.5 align-middle text-slate-700;
   }

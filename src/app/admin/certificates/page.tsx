@@ -129,7 +129,7 @@ export default async function AdminCertificatesPage() {
                           <Link href={`/verify/${c.number}`} target="_blank" className="inline-flex h-8 items-center gap-1 rounded-lg px-2.5 text-xs font-semibold text-emerald-700 hover:bg-emerald-50">
                             <ExternalLink className="h-3.5 w-3.5" /> Баталгаажуулах хуудас
                           </Link>
-                          <InlineAction action={deleteCertificateAction} fields={{ id: c.id }} variant="ghost" size="xs" className="text-rose-600 hover:bg-rose-50" confirm={`${c.number} дугаартай сертификатыг устгах уу? Нийтийн баталгаажуулалт ажиллахаа болино.`}>
+                          <InlineAction action={deleteCertificateAction} fields={{ id: c.id }} variant="ghost" size="xs" className="text-rose-600 hover:bg-rose-50" confirm={`${c.number} дугаартай сертификатыг устгах уу? Нийтийн баталгаажуулалт ажиллахаа болино.`} label="Сертификат устгах">
                             <Trash2 className="h-3.5 w-3.5" />
                           </InlineAction>
                         </div>

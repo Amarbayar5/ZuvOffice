@@ -1,13 +1,11 @@
 ﻿import Link from "next/link";
 import { notFound } from "next/navigation";
-import { and, asc, desc, eq, inArray, isNull, ne, notInArray, sql } from "drizzle-orm";
+import { and, asc, desc, eq, inArray, isNull, notInArray } from "drizzle-orm";
 import {
   ArrowLeft,
   CalendarCheck2,
   CalendarDays,
   ClipboardList,
-  Clock,
-  GraduationCap,
   Plus,
   Trash2,
   UserPlus,

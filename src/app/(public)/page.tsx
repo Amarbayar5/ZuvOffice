@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { and, asc, count, desc, eq, isNull, sql } from "drizzle-orm";
+import { and, asc, count, desc, eq, isNull } from "drizzle-orm";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -258,12 +258,12 @@ export default async function HomePage() {
                 <div className="pointer-events-none absolute -right-6 -top-10 h-48 w-48 rounded-full border border-white/10" />
                 <div className="pointer-events-none absolute -bottom-20 -left-20 h-64 w-64 rounded-full bg-emerald-400/10 blur-2xl" />
 
-                <div className="relative flex items-center justify-between">
+                <div className="relative flex items-center justify-between gap-2">
                   <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.07] px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-brand-mint backdrop-blur">
                     <span className="h-1.5 w-1.5 rounded-full bg-brand-lime" /> Since 2023
                   </span>
-                  <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-white/10 ring-1 ring-white/15">
-                    <GraduationCap className="h-5 w-5 text-brand-lime" />
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.07] px-3 py-1.5 text-[11px] font-semibold text-emerald-50/90 backdrop-blur">
+                    <MapPin className="h-3.5 w-3.5 shrink-0 text-brand-lime" /> Цэцэрлэг сум
                   </span>
                 </div>
 
@@ -279,7 +279,6 @@ export default async function HomePage() {
                 </div>
 
                 <div className="relative mt-6 overflow-hidden rounded-[24px] border border-white/15 bg-white p-1.5 shadow-float">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src="/brand/cover.jpg"
                     alt="ZUV OFFICE Education Center — Хүүхэд, залуусын ирээдүйн төлөө хамтдаа хичээцгээе"
@@ -302,34 +301,6 @@ export default async function HomePage() {
               </div>
             </div>
 
-            {/* Floating cards */}
-            <div className="absolute -left-4 top-24 hidden animate-float items-center gap-3 rounded-2xl border border-emerald-950/[0.06] bg-white/95 px-4 py-3 shadow-float backdrop-blur sm:flex lg:-left-10">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-lime text-brand-deeper">
-                <Sparkles className="h-4.5 w-4.5" />
-              </span>
-              <div>
-                <p className="text-[12.5px] font-bold text-brand-deeper">Цэцэрлэг сум</p>
-                <p className="text-[11px] text-slate-500">Архангай аймаг</p>
-              </div>
-            </div>
-
-            <div className="absolute -bottom-5 -left-2 hidden items-center gap-3 rounded-2xl border border-emerald-950/[0.06] bg-white/95 px-4 py-3.5 shadow-float backdrop-blur sm:flex lg:-left-8">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700">
-                <MonitorSmartphone className="h-4.5 w-4.5" />
-              </span>
-              <div>
-                <p className="text-[12.5px] font-bold text-brand-deeper">Нэг платформ — 4 орчин</p>
-                <p className="text-[11px] text-slate-500">Вэбсайт · Админ · Багш · Сурагч</p>
-              </div>
-            </div>
-
-            <div className="absolute -right-2 -top-3 hidden items-center gap-2 rounded-full border border-emerald-950/[0.06] bg-white px-4 py-2.5 text-[12px] font-bold text-brand-deeper shadow-float sm:inline-flex lg:-right-5">
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-60" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-600" />
-              </span>
-              Бүртгэл нээлттэй
-            </div>
           </div>
         </div>
       </section>
@@ -682,7 +653,6 @@ export default async function HomePage() {
               <article key={n.id} className={`group flex flex-col overflow-hidden rounded-[26px] border border-emerald-950/[0.07] bg-brand-cream/50 transition duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-card ${i === 0 ? "md:col-span-1" : ""}`}>
                 <Link href={`/news/${n.slug}`} className="relative block h-52 overflow-hidden bg-emerald-950">
                   {n.imageUrl ? (
-                    // eslint-disable-next-line @next/next/no-img-element
                     <img src={n.imageUrl} alt={n.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
                   ) : (
                     <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-brand-dark via-emerald-700 to-teal-600">

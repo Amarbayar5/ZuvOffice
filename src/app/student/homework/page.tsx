@@ -1,4 +1,4 @@
-﻿import { and, asc, eq, inArray, sql } from "drizzle-orm";
+﻿import { and, asc, eq, inArray } from "drizzle-orm";
 import { CheckCircle2, ClipboardList, Clock, FileText, MessageSquare, Paperclip, Send, Upload } from "lucide-react";
 import { getDb } from "@/lib/db";
 import * as s from "@/lib/db/schema";

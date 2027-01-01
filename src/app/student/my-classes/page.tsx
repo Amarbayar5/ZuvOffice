@@ -1,5 +1,5 @@
 ﻿import Link from "next/link";
-import { and, asc, eq, inArray, sql } from "drizzle-orm";
+import { asc, eq, inArray, sql } from "drizzle-orm";
 import { BookOpen, CalendarDays, Clock, MapPin, UserRound } from "lucide-react";
 import { getDb } from "@/lib/db";
 import * as s from "@/lib/db/schema";

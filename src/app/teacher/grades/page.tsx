@@ -9,7 +9,6 @@ import { PageHeading } from "@/components/portal/page-heading";
 import { SectionCard, StatCard, MiniBar } from "@/components/portal/ui";
 import { ModalForm } from "@/components/portal/action-form";
 import { Field, Input, Select, Textarea } from "@/components/ui/form";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { createGradeAction, deleteGradeAction, updateGradeAction } from "@/app/actions/teacher";
 import { ASSESSMENT_TYPE_LABELS } from "@/lib/constants";

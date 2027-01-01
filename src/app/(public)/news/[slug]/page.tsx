@@ -68,7 +68,6 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
       <div className="container-wide max-w-5xl">
         <div className="relative h-64 overflow-hidden rounded-[30px] bg-brand-deeper shadow-card sm:h-[400px]">
           {n.imageUrl ? (
-            // eslint-disable-next-line @next/next/no-img-element
             <img src={n.imageUrl} alt={n.title} className="h-full w-full object-cover" />
           ) : (
             <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-brand-dark via-emerald-700 to-teal-600">
@@ -102,7 +101,6 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
                 <Link key={r.id} href={`/news/${r.slug}`} className="group flex gap-4 rounded-[22px] border border-emerald-950/[0.06] bg-white p-3.5 shadow-soft transition hover:-translate-y-0.5 hover:shadow-card">
                   <div className="h-24 w-32 shrink-0 overflow-hidden rounded-2xl bg-brand-deeper">
                     {r.imageUrl ? (
-                      // eslint-disable-next-line @next/next/no-img-element
                       <img src={r.imageUrl} alt={r.title} className="h-full w-full object-cover" loading="lazy" />
                     ) : (
                       <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-brand-dark to-emerald-600">

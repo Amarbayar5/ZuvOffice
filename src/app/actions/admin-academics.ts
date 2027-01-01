@@ -7,7 +7,6 @@ import * as s from "@/lib/db/schema";
 import { logAudit } from "@/lib/audit";
 import { requireActionUser } from "@/lib/auth/session";
 import { notifyUsers } from "@/lib/notifications";
-import { saveUpload } from "@/lib/storage";
 import { slugify } from "@/lib/utils";
 import {
   announcementSchema,
@@ -25,11 +24,6 @@ import type { ActionState } from "@/lib/action-state";
 import { z } from "zod";
 
 const DENIED: ActionState = { ok: false, error: "Энэ үйлдлийг хийх эрх хүрэхгүй байна." };
-
-function isUniqueViolation(err: unknown): boolean {
-  const e = err as { code?: string; cause?: { code?: string } };
-  return e?.code === "23505" || e?.cause?.code === "23505";
-}
 
 /* ───────────── Courses ───────────── */
 

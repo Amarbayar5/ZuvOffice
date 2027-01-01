@@ -11,7 +11,6 @@ export function Logo({
   priority?: boolean;
 }) {
   const img = (
-    // eslint-disable-next-line @next/next/no-img-element
     <img
       src="/brand/logo.png"
       alt="ЗӨВ ОФФИС — ZUV OFFICE EDUCATION CENTER"
@@ -31,7 +30,6 @@ export function Logo({
 
 export function LogoMark({ className }: { className?: string }) {
   return (
-    // eslint-disable-next-line @next/next/no-img-element
     <img
       src="/brand/logo-mark.png"
       alt=""
