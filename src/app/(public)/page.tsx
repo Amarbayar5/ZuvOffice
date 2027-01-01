@@ -193,7 +193,7 @@ export default async function HomePage() {
             <div className="flex flex-wrap items-center gap-2.5">
               <span className="inline-flex items-center gap-2 rounded-full border border-emerald-900/10 bg-white/80 px-3.5 py-1.5 text-[12px] font-semibold text-emerald-800 shadow-sm backdrop-blur">
                 <Sparkles className="h-3.5 w-3.5 text-emerald-600" />
-                2023 оноос Цэцэрлэг хотод
+                2023 оноос Цэцэрлэг суманд
               </span>
               <span className="hidden items-center gap-2 rounded-full border border-emerald-900/10 bg-white/60 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-500 sm:inline-flex">
                 ZUV OFFICE EDUCATION CENTER
@@ -237,7 +237,7 @@ export default async function HomePage() {
             </div>
 
             <div className="mt-9 flex flex-wrap gap-x-7 gap-y-3 text-[13px] font-medium text-slate-500">
-              {["Бага бүлгийн сургалт", "Хувь хүнд анхаарсан хандлага", "Цэцэрлэг хот"].map((t) => (
+              {["Бага бүлгийн сургалт", "Хувь хүнд анхаарсан хандлага", "Цэцэрлэг сум"].map((t) => (
                 <span key={t} className="inline-flex items-center gap-2">
                   <span className="flex h-5 w-5 items-center justify-center rounded-full bg-emerald-100 text-emerald-700">
                     <Check className="h-3 w-3" strokeWidth={3} />
@@ -308,7 +308,7 @@ export default async function HomePage() {
                 <Sparkles className="h-4.5 w-4.5" />
               </span>
               <div>
-                <p className="text-[12.5px] font-bold text-brand-deeper">Цэцэрлэг хот</p>
+                <p className="text-[12.5px] font-bold text-brand-deeper">Цэцэрлэг сум</p>
                 <p className="text-[11px] text-slate-500">Архангай аймаг</p>
               </div>
             </div>
@@ -812,7 +812,7 @@ export default async function HomePage() {
           <div className="flex flex-col justify-center">
             <p className="eyebrow">Байршил ба холбоо барих</p>
             <h2 className="mt-4 font-display text-[30px] font-extrabold leading-[1.15] tracking-tight text-brand-deeper sm:text-[36px]">
-              Цэцэрлэг хотод <span className="text-gradient">танайг хүлээж байна</span>
+              Цэцэрлэг суманд <span className="text-gradient">танайг хүлээж байна</span>
             </h2>
             <p className="mt-4 max-w-md text-[14.5px] leading-relaxed text-slate-500">
               Асуулт, санал хүсэлт, бүртгэлийн талаар бидэнтэй доорх сувгаар холбогдоорой. Бид ажлын өдрүүдэд
@@ -853,7 +853,7 @@ export default async function HomePage() {
           </div>
           <div className="relative min-h-[360px] overflow-hidden rounded-[30px] border border-emerald-950/[0.07] bg-emerald-50 shadow-card">
             <iframe
-              title="ЗӨВ ОФФИС — Цэцэрлэг хот, Архангай аймгийн газрын зураг"
+              title="ЗӨВ ОФФИС — Цэцэрлэг сум, Архангай аймгийн газрын зураг"
               src={`https://www.google.com/maps?q=${encodeURIComponent(mapQuery)}&output=embed`}
               className="h-full min-h-[360px] w-full border-0"
               loading="lazy"

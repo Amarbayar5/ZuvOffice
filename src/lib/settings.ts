@@ -10,7 +10,7 @@ export const DEFAULT_SETTINGS: SettingsMap = {
   "org.established": 2023,
   "contact.phone": "8806 2134",
   "contact.email": "zuvoffice@gmail.com",
-  "contact.address": "Цэцэрлэг хот, Архангай аймаг, Монгол",
+  "contact.address": "Цэцэрлэг сум, Архангай аймаг, Монгол",
   "contact.facebook": "https://www.facebook.com/ZUVOffice",
   "contact.mapQuery": "Tsetserleg, Arkhangai, Mongolia",
   "notifications.applicationAlerts": true,

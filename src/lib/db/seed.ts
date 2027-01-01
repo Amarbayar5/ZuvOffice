@@ -1263,7 +1263,7 @@ export async function seedDatabase(db: Database, opts?: { force?: boolean }) {
     { key: "org.established", value: 2023, group: "organization", label: "Байгуулагдсан он" },
     { key: "contact.phone", value: "8806 2134", group: "contact", label: "Утас" },
     { key: "contact.email", value: "zuvoffice@gmail.com", group: "contact", label: "Имэйл" },
-    { key: "contact.address", value: "Цэцэрлэг хот, Архангай аймаг, Монгол", group: "contact", label: "Хаяг" },
+    { key: "contact.address", value: "Цэцэрлэг сум, Архангай аймаг, Монгол", group: "contact", label: "Хаяг" },
     { key: "contact.facebook", value: "https://www.facebook.com/ZUVOffice", group: "contact", label: "Facebook" },
     { key: "contact.mapQuery", value: "Tsetserleg, Arkhangai, Mongolia", group: "contact", label: "Газрын зургийн хайлт" },
     { key: "notifications.applicationAlerts", value: true, group: "notifications", label: "Шинэ хүсэлтийн мэдэгдэл" },

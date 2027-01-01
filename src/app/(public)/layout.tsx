@@ -7,7 +7,7 @@ export default async function PublicLayout({ children }: { children: React.React
   const settings = await getSettings();
   const phone = settingString(settings, "contact.phone", "8806 2134");
   const email = settingString(settings, "contact.email", "zuvoffice@gmail.com");
-  const address = settingString(settings, "contact.address", "Цэцэрлэг хот, Архангай аймаг, Монгол");
+  const address = settingString(settings, "contact.address", "Цэцэрлэг сум, Архангай аймаг, Монгол");
   const slogan = settingString(
     settings,
     "org.slogan",

@@ -7,7 +7,7 @@ import { ContactForm } from "@/components/public/contact-form";
 
 export const metadata: Metadata = {
   title: "Холбоо барих",
-  description: "ЗӨВ ОФФИС боловсролын төвтэй холбогдох: утас 8806 2134, имэйл zuvoffice@gmail.com, Цэцэрлэг хот, Архангай аймаг.",
+  description: "ЗӨВ ОФФИС боловсролын төвтэй холбогдох: утас 8806 2134, имэйл zuvoffice@gmail.com, Цэцэрлэг сум, Архангай аймаг.",
 };
 
 export default async function ContactPage() {
@@ -34,7 +34,7 @@ export default async function ContactPage() {
               {[
                 { icon: Phone, label: "Утас", value: phone, href: SITE.phoneHref, sub: "Ажлын өдрүүдэд" },
                 { icon: Mail, label: "Имэйл", value: email, href: `mailto:${email}`, sub: "24 цагийн дотор" },
-                { icon: MapPin, label: "Хаяг", value: address, href: undefined, sub: "Цэцэрлэг хот" },
+                { icon: MapPin, label: "Хаяг", value: address, href: undefined, sub: "Цэцэрлэг сум" },
                 { icon: Clock, label: "Ажиллах цаг", value: hours, href: undefined, sub: "Өөрчлөгдөж болно" },
               ].map((c) => {
                 const inner = (
